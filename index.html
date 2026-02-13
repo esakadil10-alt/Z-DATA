@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Football Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⚽ Ultimate Football Manager</h1>
+
+<button class="mode" onclick="toggleMode()">🌙 Dark Mode</button>
+
+<!-- TIMER -->
+<div id="timer" class="timer">00:00</div>
+<div>
+<button onclick="startTimer()">Start</button>
+<button onclick="pauseTimer()">Pause</button>
+<button onclick="resetTimer()">Reset Time</button>
+</div>
+
+<!-- SCOREBOARD -->
+<h2>Match Score</h2>
+
+<div class="score-board">
+
+<div class="team">
+<input id="teamAName" placeholder="Team A">
+<input type="file" onchange="loadLogo(event,'A')">
+<img id="logoA" class="logo">
+<div id="scoreA" class="score">0</div>
+<button onclick="addGoal('A')">⚽ Goal</button>
+</div>
+
+<div class="team">
+<input id="teamBName" placeholder="Team B">
+<input type="file" onchange="loadLogo(event,'B')">
+<img id="logoB" class="logo">
+<div id="scoreB" class="score">0</div>
+<button onclick="addGoal('B')">⚽ Goal</button>
+</div>
+
+</div>
+
+<button class="reset" onclick="resetMatch()">Reset Match</button>
+
+<hr>
+
+<!-- EVENTS -->
+<h2>أحداث المباراة</h2>
+<ul id="event-list"></ul>
+
+<hr>
+
+<!-- MATCH STATS -->
+<h2>📊 Match Stats</h2>
+<div class="stats">
+
+<div>
+<h3 id="posA">50%</h3>
+<p>Team A Possession</p>
+<button onclick="addPossession('A')">+5%</button>
+</div>
+
+<div>
+<h3 id="posB">50%</h3>
+<p>Team B Possession</p>
+<button onclick="addPossession('B')">+5%</button>
+</div>
+
+</div>
+
+<hr>
+
+<!-- CARDS -->
+<h2>🟥 Cards</h2>
+
+<div class="cards">
+
+<div>
+<p>Team A</p>
+<button onclick="addCard('A','yellow')">🟨 Yellow</button>
+<button onclick="addCard('A','red')">🟥 Red</button>
+<p id="cardsA">0 🟨 | 0 🟥</p>
+</div>
+
+<div>
+<p>Team B</p>
+<button onclick="addCard('B','yellow')">🟨 Yellow</button>
+<button onclick="addCard('B','red')">🟥 Red</button>
+<p id="cardsB">0 🟨 | 0 🟥</p>
+</div>
+
+</div>
+
+<hr>
+
+<!-- LEAGUE TABLE -->
+<h2>🏆 League Table</h2>
+
+<div class="match-form">
+<input id="leagueTeam1" placeholder="Team 1">
+<input id="leagueScore1" type="number" placeholder="Score">
+<input id="leagueTeam2" placeholder="Team 2">
+<input id="leagueScore2" type="number" placeholder="Score">
+<button onclick="addLeagueMatch()">Add Match</button>
+</div>
+
+<table id="leagueTable">
+<thead>
+<tr>
+<th>Team</th>
+<th>P</th>
+<th>W</th>
+<th>D</th>
+<th>L</th>
+<th>Pts</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+
+<button class="reset" onclick="resetLeague()">Reset League</button>
+
+</div>
+
+<audio id="goalSound">
+<source src="https://www.soundjay.com/human/applause-8.mp3">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+

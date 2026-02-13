@@ -1,0 +1,111 @@
+body{
+font-family:Arial;
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to right,#1e3c72,#2a5298);
+color:white;
+min-height:100vh;
+transition:0.3s;
+}
+
+.dark{background:#111;}
+
+.container{
+background:white;
+color:black;
+padding:30px;
+border-radius:15px;
+width:95%;
+max-width:800px;
+text-align:center;
+}
+
+.dark .container{
+background:#222;
+color:white;
+}
+
+.score-board{
+display:flex;
+justify-content:space-between;
+margin:20px 0;
+}
+
+.team{width:45%;}
+
+.score{
+font-size:60px;
+}
+
+.team:first-child .score{color:#007bff;}
+.team:last-child .score{color:#dc3545;}
+
+.logo{
+width:80px;
+height:80px;
+object-fit:cover;
+margin:10px 0;
+}
+
+button{
+padding:10px 15px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin:5px;
+background:#28a745;
+color:white;
+}
+
+.reset{background:#dc3545;}
+.mode{background:#333;}
+
+.timer{
+font-size:40px;
+margin:15px 0;
+}
+
+.stats,.cards{
+display:flex;
+justify-content:space-around;
+margin:20px 0;
+}
+
+.latest-goal{
+background:#ffe066;
+padding:8px;
+border-radius:6px;
+font-weight:bold;
+}
+
+table{
+width:100%;
+margin-top:20px;
+border-collapse:collapse;
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+th{
+background:#2a5298;
+color:white;
+}
+
+th,td{
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+tr:hover{background:#f2f2f2;}
+
+input{
+padding:8px;
+margin:5px;
+text-align:center;
+}
+
+
